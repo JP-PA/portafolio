@@ -7,7 +7,7 @@ const projects = [
   {
     title: "Gestor de gastos",
     description: "Aplicación para registrar gastos usando Node.js y JavaScript.",
-    link: "https://github.com/JP-PA/gastos-app"
+    link: "https://github.com/JP-PA/control-gastos"
   }
 ];
 
