@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.hero {
+  background-color: #222;
+  color: #fff;
+  padding: 40px;
+  text-align: center;
+}
+
+section {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.project {
+  background: #fff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.project a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+.project a:hover {
+  text-decoration: underline;
+}
